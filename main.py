@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-"""Write the houseplant's one-line review to /output/entry.txt."""
+"""Write the houseplant's performance review to /output/entry.txt."""
 import os
 
 ENTRY = (
